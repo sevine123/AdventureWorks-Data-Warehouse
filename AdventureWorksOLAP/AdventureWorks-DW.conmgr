@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="AdventureWorks-DW"
+  DTS:DTSID="{4C270B38-0851-4D36-B3A9-BCA91D046850}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=SEVINEDELLNB\OLAP;Initial Catalog=AdventureWorks-DW;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-AdventureWorksOLAP-{4C270B38-0851-4D36-B3A9-BCA91D046850}SEVINEDELLNB\OLAP.AdventureWorks-DW;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
